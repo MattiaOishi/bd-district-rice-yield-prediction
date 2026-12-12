@@ -27,7 +27,8 @@ https://doi.org/10.17632/h94z4ftts2.1 (CC BY 4.0, accessed 12 December 2026)
 | XGBoost, tuned (selected by validation) | 0.256 | 0.205 | 0.910 |
 | Historical mean | 0.355 | 0.301 | 0.827 |
 
-**Key finding:** no machine learning model beat last season's yield on the test years.
+**Key finding:** no machine learning model beat last season's yield on the test years,
+and adding climate data did not improve accuracy (test RMSE 0.242 without it, 0.256 with it).
 
 ## Structure
 - `rice_yield_final_fixed.ipynb`: full analysis
