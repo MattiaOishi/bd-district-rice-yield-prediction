@@ -1,0 +1,10 @@
+Model,Family,CV_RMSE_mean,CV_RMSE_sd,CV_MAE_mean,CV_R2_mean,Test_RMSE,Test_MAE,Test_R2,Test_MAPE,Test_RMSE_vs_persistence_%,Decision
+XGBoost (tuned),Tuned ensemble,0.2489,0.0169,0.184,0.9222,0.2563,0.2055,0.9099,6.8199,-17.1062,Selected (lowest CV RMSE)
+Random Forest,Bagging ensemble,0.2491,0.013,0.1818,0.9223,0.253,0.2008,0.9122,6.7388,-15.6103,Not selected
+HistGradientBoosting,Boosting ensemble,0.2594,0.0161,0.1889,0.9155,0.2603,0.2007,0.907,6.7462,-18.9608,Not selected
+Persistence (last season),Naive baseline,0.2643,0.0085,0.183,0.9127,0.2188,0.1605,0.9343,5.5527,0.0,Reference
+XGBoost,Regularised boosting,0.2646,0.0189,0.1959,0.912,0.2571,0.1997,0.9092,6.6776,-17.5074,Not selected
+Historical mean,Naive baseline,0.273,0.0207,0.2063,0.9062,0.355,0.3011,0.827,10.0158,-62.2359,Reference
+Ridge regression,Linear (ML baseline),0.2838,0.0525,0.2211,0.8954,0.2436,0.1892,0.9185,6.3866,-11.335,Not selected
+k-NN,Instance-based,0.4004,0.0325,0.3085,0.799,0.4653,0.3836,0.7029,12.8936,-112.61,Not selected
+SVR (RBF),Kernel,0.4146,0.0688,0.3143,0.7792,0.3792,0.2999,0.8027,10.3766,-73.2657,Not selected

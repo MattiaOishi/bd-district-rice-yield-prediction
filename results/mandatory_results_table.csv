@@ -1,0 +1,10 @@
+Model,Primary metric: Test RMSE (t/ha),Secondary metric: Test MAE (t/ha),CV/validation RMSE (mean ± sd),Final test R² / MAPE,Decision
+XGBoost (tuned),0.256,0.205,0.249 ± 0.017,0.910 / 6.82%,Selected (lowest CV RMSE)
+Random Forest,0.253,0.201,0.249 ± 0.013,0.912 / 6.74%,Not selected
+HistGradientBoosting,0.26,0.201,0.259 ± 0.016,0.907 / 6.75%,Not selected
+Persistence (last season),0.219,0.16,0.264 ± 0.008,0.934 / 5.55%,Reference
+XGBoost,0.257,0.2,0.265 ± 0.019,0.909 / 6.68%,Not selected
+Historical mean,0.355,0.301,0.273 ± 0.021,0.827 / 10.02%,Reference
+Ridge regression,0.244,0.189,0.284 ± 0.052,0.919 / 6.39%,Not selected
+k-NN,0.465,0.384,0.400 ± 0.033,0.703 / 12.89%,Not selected
+SVR (RBF),0.379,0.3,0.415 ± 0.069,0.803 / 10.38%,Not selected

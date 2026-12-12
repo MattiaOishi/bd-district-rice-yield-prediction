@@ -1,0 +1,42 @@
+{
+  "data_source": "data/Phase5_Final_Merged_Primary_2015_2024.csv",
+  "doi": "10.17632/h94z4ftts2.1",
+  "rows_after_cleaning": 1728,
+  "dev_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "test_years": [
+    2022,
+    2023
+  ],
+  "selected_model": "XGBoost (tuned)",
+  "tuned_model_best_params": {
+    "subsample": 0.6,
+    "reg_lambda": 3.0,
+    "reg_alpha": 0.5,
+    "n_estimators": 200,
+    "min_child_weight": 5,
+    "max_depth": 2,
+    "learning_rate": 0.08,
+    "colsample_bytree": 0.5
+  },
+  "test_metrics_selected": {
+    "RMSE": 0.25626516385476833,
+    "MAE": 0.2054783945853511,
+    "R2": 0.9098655105513261,
+    "MAPE": 6.819921084213913
+  },
+  "test_rmse_95ci_cluster_bootstrap": [
+    0.23221938161157596,
+    0.27999082094067357
+  ],
+  "persistence_test_rmse": 0.21883135986987787,
+  "rmse_reduction_vs_persistence_pct": -17.106233771589892,
+  "wilcoxon_p_vs_persistence": 2.4376474861653733e-10,
+  "climate_ablation_test_rmse_history_only": 0.24191161176819845
+}

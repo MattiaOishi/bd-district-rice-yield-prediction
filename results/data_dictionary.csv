@@ -1,0 +1,67 @@
+column,dtype,n_missing,n_unique,example,role
+district_id,int64,0,64,1,Excluded: identifier
+adm2_code,int64,0,64,5795,Excluded: identifier
+district,object,0,64,Bagerhat,Unit id: district
+dist_bbs,object,0,64,Bagerhat,Not used
+dist_clim,object,0,64,Bagerhat,Not used
+crop_id,int64,0,3,1,Excluded: identifier
+crop,object,0,3,Aus,Unit id: rice crop/season
+cropyr,object,0,9,2015-16,Time index: crop-year
+year_start,int64,0,9,2015,Excluded: identifier
+year_end,int64,0,9,2016,Excluded: identifier
+area_ha,float64,0,1708,6852.0,Excluded: contemporaneous area
+yield_t_ha,float64,0,1305,2.216,TARGET: yield (t/ha)
+prod_mt,float64,0,1724,15186.0,Excluded: target-derived (leakage)
+yield_calc,float64,0,1728,2.216287215411559,Excluded: target-derived (leakage)
+yield_diff,float64,0,1725,0.0002872154115585,Excluded: target-derived (leakage)
+yield_diff_pct,float64,0,1726,0.0129609842761064,Excluded: target-derived (leakage)
+area_raw,float64,0,1708,6852.0,Excluded: contemporaneous area
+yield_raw,float64,0,1305,2.216,Excluded: target-derived (leakage)
+prod_raw,float64,0,1724,15186.0,Excluded: target-derived (leakage)
+corr_flag,int64,0,2,0,Not used
+corr_note,object,1710,4,BRRI compilation assigned Moulvibazar and Meherpur totals to the opposite district. Values reassigned from the Meherpur row.,Not used
+corr_source,object,1710,3,BBS Yearbook of Agricultural Statistics 2022,Not used
+src_page,int64,0,3,1,Not used
+src_doc,object,0,1,"BRRI District wise Area, Production and Yield (compiled from BBS Yearbooks)",Not used
+area_yoy_pct,float64,192,1534,-20.11091652072388,Excluded: contemporaneous area
+yield_yoy_pct,float64,192,1533,6.768953068592043,Excluded: target-derived (leakage)
+prod_yoy_pct,float64,192,1536,-14.70433293823258,Excluded: target-derived (leakage)
+qa_math,int64,0,2,0,Not used
+qa_area50,int64,0,2,0,Excluded: contemporaneous area
+qa_yld25,int64,0,2,0,Not used
+qa_prod50,int64,0,2,0,Excluded: target-derived (leakage)
+qa_spike,int64,0,2,0,Not used
+qa_any,int64,0,2,0,Not used
+qa_reason,object,1588,12,|Production YoY| > 50%,Not used
+window,object,0,1,primary,Not used
+n_months,int64,0,1,6,Not used
+n_days,int64,0,3,184,Not used
+chirps_rain_total_mm,float64,0,1728,1774.938976287842,Input: climate / exposure
+chirps_rain_anom_mm,float64,0,1728,318.6111505031586,Input: climate / exposure
+chirps_heavy20_days,float64,0,1728,29.21553903818131,Input: climate / exposure
+era_precip_total_mm,float64,0,1728,1648.574855804443,Input: climate / exposure
+era_precip_anom_mm,float64,0,1728,246.7127804756164,Input: climate / exposure
+era_runoff_total_mm,float64,0,1728,752.7718249559402,Input: climate / exposure
+era_surface_runoff_total_mm,float64,0,1728,160.8601654618979,Input: climate / exposure
+era_evap_total_mm,float64,0,1728,655.3112945556641,Input: climate / exposure
+chirps_max1d_mm,float64,0,1426,100.08321,Input: climate / exposure
+chirps_rain_z_mean,float64,0,1728,0.3449458159875392,Not used
+era_temp_mean_c,float64,0,1728,27.79881896143374,Input: climate / exposure
+era_temp_min_mean_c,float64,0,1728,22.93125771439594,Input: climate / exposure
+era_temp_max_mean_c,float64,0,1728,33.93784417276797,Input: climate / exposure
+era_temp_anom_c,float64,0,1728,-0.4415269509605739,Input: climate / exposure
+era_temp_z_mean,float64,0,1728,-0.6065387037826635,Not used
+era_rh_mean_pct,float64,0,1728,80.46123027801514,Input: climate / exposure
+era_sm_0_7_mean,float64,0,1728,0.3833138272166252,Input: climate / exposure
+era_sm_7_28_mean,float64,0,1728,0.3837160472960576,Input: climate / exposure
+era_sm_0_28_mean,float64,0,1728,0.3836154922761995,Input: climate / exposure
+era_sm_0_100_mean,float64,0,1728,0.3696121720985874,Input: climate / exposure
+era_sm028_anom,float64,0,1728,0.0038447866985655,Input: climate / exposure
+era_sm028_z_mean,float64,0,1728,0.2220196698492493,Not used
+ln_yield,float64,0,1305,0.7957037688850375,Excluded: target-derived (leakage)
+z_rain_anom,float64,0,1728,1.164013048354992,Input: climate / exposure
+z_temp_anom,float64,0,1728,-1.149658018737147,Input: climate / exposure
+z_sm_anom,float64,0,1728,0.1986768636271156,Input: climate / exposure
+qa_weather_p1p99,int64,0,2,0,Not used
+fe_dc,int64,0,192,1,Excluded: target-derived (leakage)
+fe_cy,int64,0,27,1,Excluded: target-derived (leakage)
