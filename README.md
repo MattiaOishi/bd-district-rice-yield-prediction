@@ -1,5 +1,3 @@
-# bd-district-rice-yield-prediction
-Machine Learning Project for a Pressing Societal Issue in Bangladesh.
 # District-Level Rice Yield Estimation in Bangladesh
 EEE436(1) Introduction to Machine Learning
 
