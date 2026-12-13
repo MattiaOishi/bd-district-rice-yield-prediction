@@ -2,9 +2,9 @@
 EEE436(1) Introduction to Machine Learning | Group 5
 
 **Group Members:** 
-Rashad Azim Dhrubo (2023-80-035),
-Shreya Barman (2023-3-80-048),
-Mattia Jahan Oishi (2023-3-80-097)
+Rashad Azim Dhrubo (035),
+Shreya Barman (048),
+Mattia Jahan Oishi (097)
 
 ## Problem
 End-of-season estimation of district rice yield (t/ha) for Aus, Aman and Boro,
