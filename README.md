@@ -1,4 +1,4 @@
-# District-Level Rice Yield Estimation in Bangladesh
+# District-Level Rice Yield Prediction in Bangladesh
 EEE436(1) Introduction to Machine Learning | Group 5
 
 **Group Members:** 
