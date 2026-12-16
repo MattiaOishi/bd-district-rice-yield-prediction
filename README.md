@@ -1,10 +1,10 @@
-# District-Level Rice Yield Prediction in Bangladesh
+# District-Level Rice Yield Estimation in Bangladesh
 EEE436(1) Introduction to Machine Learning | Group 5
 
 **Group Members:** 
-Rashad Azim Dhrubo (035),
-Shreya Barman (048),
-Mattia Jahan Oishi (097)
+- Rashad Azim Dhrubo (035),
+- Shreya Barman (048),
+- Mattia Jahan Oishi (097)
 
 ## Problem
 End-of-season estimation of district rice yield (t/ha) for Aus, Aman and Boro,
@@ -13,21 +13,23 @@ to support food planning.
 ## Dataset
 The dataset is not stored in this repository.
 
-**Title:** Replication Materials for "Growing-Season Climate Anomalies and Regional Rice Productivity in Bangladesh"
-**Source:** Mendeley Data, V1, https://doi.org/10.17632/h94z4ftts2.1
-**Licence:** CC BY 4.0
-**Accessed:** 12 December 2026
-**File used:** `Phase5_Final_Merged_Primary_2015_2024.csv`, in the `03_merge` folder of the downloaded ZIP
-**Underlying sources:** yield from BRRI/BBS, rainfall from CHIRPS, climate from ERA5-Land
+- **Title:** Replication Materials for "Growing-Season Climate Anomalies and Regional Rice Productivity in Bangladesh"
+- **Source:** Mendeley Data, V1, https://doi.org/10.17632/h94z4ftts2.1
+- **Licence:** CC BY 4.0
+- **Accessed:** 12 December 2026
+- **File used:** `Phase5_Final_Merged_Primary_2015_2024.csv`, in the `03_merge` folder of the downloaded ZIP
+- **Underlying sources:** yield from BRRI/BBS, rainfall from CHIRPS, climate from ERA5-Land
 
-To reproduce, download and extract the package, then upload the CSV when the notebook asks for it, or place it in this folder.
+To reproduce, download and extract the package, then upload the CSV when the notebook asks for it, or place it in `data/` folder.
 
 ## How to run
-The notebook is self-contained and does not import from src/.
+The notebook is self-contained and does not import from `src/`.
 
 1. Open `rice_yield_final_fixed.ipynb` in Google Colab.
 2. Click Runtime, then Run all.
 3. Upload `Phase5_Final_Merged_Primary_2015_2024.csv` when asked.
+
+To run locally instead, install the libraries with `pip install -r requirements.txt` and put the CSV in `data/`.
 
 ## Test results (2022-23 and 2023-24)
 | Model | RMSE | MAE | R2 |
