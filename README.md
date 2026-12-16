@@ -11,9 +11,20 @@ End-of-season estimation of district rice yield (t/ha) for Aus, Aman and Boro,
 to support food planning.
 
 ## Dataset
-https://doi.org/10.17632/h94z4ftts2.1 (CC BY 4.0, accessed 12 December 2026)
+The dataset is not stored in this repository.
+
+**Title:** Replication Materials for "Growing-Season Climate Anomalies and Regional Rice Productivity in Bangladesh"
+**Source:** Mendeley Data, V1, https://doi.org/10.17632/h94z4ftts2.1
+**Licence:** CC BY 4.0
+**Accessed:** 12 December 2026
+**File used:** `Phase5_Final_Merged_Primary_2015_2024.csv`, in the `03_merge` folder of the downloaded ZIP
+**Underlying sources:** yield from BRRI/BBS, rainfall from CHIRPS, climate from ERA5-Land
+
+To reproduce, download and extract the package, then upload the CSV when the notebook asks for it, or place it in this folder.
 
 ## How to run
+The notebook is self-contained and does not import from src/.
+
 1. Open `rice_yield_final_fixed.ipynb` in Google Colab.
 2. Click Runtime, then Run all.
 3. Upload `Phase5_Final_Merged_Primary_2015_2024.csv` when asked.
@@ -34,5 +45,5 @@ and adding climate data did not improve accuracy (test RMSE 0.242 without it, 0.
 - `rice_yield_final_fixed.ipynb`: full analysis
 - `data/`: download instructions
 - `results/`: tables, figures and saved model
-- `src/`: reserved for helper code
+- `src/utils.py`: helper functions with the same logic as the notebook
 - `requirements.txt`: Python libraries
